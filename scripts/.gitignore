@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Data files (DO NOT upload videos)
+data/*.mp4
+
+# Outputs
+outputs/
+
+# CSV files (optional)
+*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
